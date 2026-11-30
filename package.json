@@ -1,0 +1,28 @@
+{
+  "name": "ai-crop-advisor-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "generate-data": "node scripts/generateDataset.js",
+    "train": "node ml/train.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "better-sqlite3": "latest",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "ml-cart": "^2.1.1",
+    "ml-knn": "^3.0.0",
+    "ml-naivebayes": "^4.0.0",
+    "ml-random-forest": "^2.1.0",
+    "pdfkit": "^0.16.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,16 @@
+services:
+  ai-crop-advisor:
+    build: .
+    container_name: ai-crop-advisor
+    ports:
+      - "5001:5001"
+    environment:
+      - NODE_ENV=production
+      - PORT=5001
+      - DB_PATH=/app/server/data/crop_advisor.db
+    volumes:
+      - crop_advisor_data:/app/server/data
+    restart: unless-stopped
+
+volumes:
+  crop_advisor_data:
